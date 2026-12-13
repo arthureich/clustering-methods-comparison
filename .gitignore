@@ -1,0 +1,18 @@
+# Python and local environments
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+# Local experiment outputs
+Calibracao_*.csv
+Melhores_Parametros.csv
+Comparacao_Final.csv
+Comparacao_Sem_Ruidos.csv
+Informacoes_Agrupamentos.csv
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Course dataset
+Base8.csv
